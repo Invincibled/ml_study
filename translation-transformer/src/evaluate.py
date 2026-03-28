@@ -31,7 +31,8 @@ def run_evaluate():
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 
     # 2. 词表
-    # with open(MODELS_DIR / "vocab.txt", "r", encoding="utf-8") as f:
+    # with open(MODELS_DIR
+    # / "vocab.txt", "r", encoding="utf-8") as f:
     #     vocab_list = [line.strip() for line in f.readlines()]
     # print("此表加载成功")
     zh_tokenizer = ChineseTokenizer.from_vocab(MODELS_DIR / "zh_vocab.txt")
